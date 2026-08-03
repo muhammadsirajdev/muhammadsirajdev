@@ -9,7 +9,7 @@
 <br/>
 
 <!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=140&lines=%F0%9F%A7%A0+AI+Engineer+%7C+Backend+Architect;%F0%9F%A4%96+AI+Automations+%E2%80%A2+n8n+%E2%80%A2+Make+%E2%80%A2+Zapier;%F0%9F%94%A5+FastAPI+%E2%80%A2+LLMs+%E2%80%A2+Full+Stack+Wizard;%F0%9F%8E%AE+Turning+Coffee+into+Code+Since+Forever" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=140&lines=%F0%9F%A7%A0+AI+Engineer+%7C+Backend+Architect;%F0%9F%A4%96+AI+Agents+%E2%80%A2+LangGraph+%E2%80%A2+CrewAI+%E2%80%A2+AutoGen;%F0%9F%94%A5+FastAPI+%E2%80%A2+LLMs+%E2%80%A2+Full+Stack+Wizard;%F0%9F%8E%AE+Turning+Coffee+into+Code+Since+Forever" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -36,16 +36,24 @@ superpower: Making backends that don't crash (mostly)
 fuel: ☕ Coffee → Code → Deploy → Repeat
 
 currently:
-  building: Full Stack Web, AI Apps & Automations
-  learning: AWS & Fine-tuning LLMs
+  building: AI Agents, Full Stack Web & Automations
+  learning: MLOps & AWS
   automating: Boring stuff with n8n, Make & Zapier
   vibing_with: Open-source projects (no gatekeeping)
 
+recently_conquered:
+  - LangGraph (stateful agent workflows 🕸️)
+  - CrewAI (multi-agent crews 🤝)
+  - AutoGen (agents that talk to each other 💬)
+  - A2A (Agent-to-Agent protocol 🔗)
+  - MCP (Model Context Protocol ⚙️)
+
 ask_me_about:
   - FastAPI (my beloved 💚)
+  - AI Agents & Multi-Agent Systems (LangGraph ⚡ CrewAI ⚡ AutoGen)
+  - A2A & MCP Protocols
   - AI Automations & Workflows (n8n ⚡ Make ⚡ Zapier)
   - Fine-tuning LLMs
-  - AI Agents that actually work
   - JavaScript (the chaotic good language)
 
 fun_fact: >
@@ -66,6 +74,7 @@ fun_fact: >
 ![Commits](https://img.shields.io/badge/Total_Commits-🔥_Never_Stops-238636?style=flat-square&labelColor=0d1117)
 ![PRs](https://img.shields.io/badge/Pull_Requests-✅_Always_Merging-58a6ff?style=flat-square&labelColor=0d1117)
 ![Automations](https://img.shields.io/badge/Workflows_Automated-🤖_While_I_Sleep-a371f7?style=flat-square&labelColor=0d1117)
+![Agents](https://img.shields.io/badge/AI_Agents_Deployed-🕹️_Working_24%2F7-1C3C3C?style=flat-square&labelColor=0d1117)
 ![Issues](https://img.shields.io/badge/Bugs_Squashed-🐛_Countless-da3633?style=flat-square&labelColor=0d1117)
 ![Stars](https://img.shields.io/badge/Stars_Earned-⭐_Collecting-e3b341?style=flat-square&labelColor=0d1117)
 
@@ -120,6 +129,23 @@ fun_fact: >
 <tr>
 <td align="center" width="50%" colspan="2">
 
+### 🕹️ AI Agent Frameworks
+<i>Building agents that think, plan, and get stuff done</i>
+<br/><br/>
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A5F?style=for-the-badge&logo=probot&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![A2A](https://img.shields.io/badge/A2A_Protocol-4B32C3?style=for-the-badge&logo=protocolsdotio&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%" colspan="2">
+
 ### ⚡ AI Automation Alchemy
 <i>Why do it manually when a robot can do it at 3AM?</i>
 <br/><br/>
@@ -127,7 +153,6 @@ fun_fact: >
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Make](https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white)
 ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Webhooks](https://img.shields.io/badge/Webhooks-2088FF?style=for-the-badge&logo=webhooks&logoColor=white)
 
@@ -184,6 +209,22 @@ fun_fact: >
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%" colspan="2">
+
+### 🚀 MLOps Toolkit
+<i>Currently leveling up — shipping models like a boss</i>
+<br/><br/>
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![SageMaker](https://img.shields.io/badge/AWS_SageMaker-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white)
 
 </td>
 </tr>
