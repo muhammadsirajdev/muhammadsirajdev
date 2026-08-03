@@ -31,7 +31,7 @@
 ```yaml
 name: Muhammad Siraj
 location: Pakistan 🇵🇰
-role: Software Engineer & AI Enthusiast
+role: Full-Stack AI Engineer
 superpower: Making backends that don't crash (mostly)
 fuel: ☕ Coffee → Code → Deploy → Repeat
 
@@ -40,13 +40,6 @@ currently:
   learning: MLOps & AWS
   automating: Boring stuff with n8n, Make & Zapier
   vibing_with: Open-source projects (no gatekeeping)
-
-recently_conquered:
-  - LangGraph (stateful agent workflows 🕸️)
-  - CrewAI (multi-agent crews 🤝)
-  - AutoGen (agents that talk to each other 💬)
-  - A2A (Agent-to-Agent protocol 🔗)
-  - MCP (Model Context Protocol ⚙️)
 
 ask_me_about:
   - FastAPI (my beloved 💚)
