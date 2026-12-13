@@ -34,35 +34,9 @@ My work spans multiple engineering domains:
 
 ### 🚀 What I've Been Building
 
-**1. Agentic Email & Booking System**
-
-An AI-powered email and booking agent for a roofing company serving thousands of customers across 4 US states.
-
-- Reads and responds to customer emails.
-- Follows up with leads and manages conversations.
-- Books meetings and notifies the sales team.
-- Built using LangGraph and MCP.
-- Deployed on AWS.
-
-**2. End-to-End HVAC Automation Suite**
-
-An automation system consisting of 8 interconnected workflows for an HVAC business.
-
-- Missed-call text-back and lead intake.
-- Appointment booking and reminders.
-- Estimate follow-ups at 2, 5, and 10 days.
-- Seasonal maintenance reminders.
-- Review requests, invoicing, and membership renewals.
-- Built with LangGraph and MCP, deployed on AWS.
-
-**3. AI Product Recommendation Chatbot**
-
-A conversational product assistant for a beauty business with a catalog of 1,500 products.
-
-- Understands natural-language product queries.
-- Provides relevant product recommendations.
-- Answers customer questions using product information.
-- Built with LangGraph and FastAPI.
+- 🤖 AI-powered products and agentic systems that handle real business work
+- ⚡ Automations that take care of leads, bookings, follow-ups and customer communication
+- ☁️ Scalable backends and cloud deployments on AWS
 
 ### 🎯 Currently Exploring
 
